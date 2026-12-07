@@ -12,7 +12,7 @@ edition = "2021"
 homepage = "https://traverseresearch.nl"
 keywords = ["arm", "neural-graphics", "upscaling", "nss", "vulkan"]
 license = "MIT"
-repository = "https://github.com/Traverse-Research/arm-neural-graphisc-rs"
+repository = "https://github.com/Traverse-Research/arm-neural-graphics-rs"
 rust-version = "1.74"
 version = "0.1.0+v1.1.1"
 
